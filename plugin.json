@@ -1,0 +1,6 @@
+{
+  "name": "nicabar.otel",
+  "version": "0.1.0",
+  "title": "OpenTelemetry Traces",
+  "description": "Export lightweight traces from Pi Roam sessions to an OTLP/HTTP collector. Payload capture is off by default."
+}

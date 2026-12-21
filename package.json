@@ -1,0 +1,17 @@
+{
+  "name": "pi-roam-otel",
+  "version": "0.1.0",
+  "description": "OTLP/HTTP traces from Pi Roam's Durable worker hooks",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=26.15.1"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-roam": "^1.10.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts"
+  },
+  "files": ["plugin.json", "plugin.ts", "contract.ts", "server.ts", "worker.ts", "src", "README.md", "CHANGELOG.md", "LICENSE"]
+}
